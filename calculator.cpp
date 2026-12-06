@@ -1,33 +1,48 @@
 #include <iostream>
 
-int main() {
+int getNum() {
 
   std::cout << "Enter a num: " << "\n";
-  int num1{};
-  std::cin >> num1;
+  int num{};
+  std::cin >> num;
+
+  return num;
+}
+
+char getOperator() {
 
   std::cout << "Enter an operator (+,-,*,/) " << "\n";
   char op{};
   std::cin >> op;
 
-  std::cout << "Enter another num: " << "\n";
-  int num2{};
-  std::cin >> num2;
+  return op;
+}
+
+void calculation(int x, char op,int y ) {
 
   switch (op) {
   case '+':
-    std::cout << num1 + num2;
+    std::cout << x + y << "\n";
     break;
   case '-':
-    std::cout << num1 - num2;
+    std::cout << x - y << "\n";
     break;
   case '*':
-    std::cout << num1 * num2;
+    std::cout << x * y << "\n";
     break;
   case '/':
-    std::cout << (num1 / num2);
+    std::cout << x/y << "\n";
     break;
   }
+}
+
+int main() {
+
+  int num1 {getNum()};
+  char o {getOperator()};
+  int num2 {getNum()};
+  
+  calculation(num1 , o, num2);
   
   return 0;
 }

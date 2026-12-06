@@ -1,4 +1,6 @@
 #include <iostream>
+#include <ostream>
+#include <pthread.h>
 
 int getNum() {
 
@@ -36,6 +38,15 @@ void calculation(int x, char op,int y ) {
   }
 }
 
+void exit() {
+
+  std::cout << "Press 'q' if you want to quit";
+  char quit{};
+  std::cin >> quit;
+  
+}
+
+
 int main() {
 
   int num1 {getNum()};
@@ -43,6 +54,8 @@ int main() {
   int num2 {getNum()};
   
   calculation(num1 , o, num2);
+  exit();
+  
   
   return 0;
 }

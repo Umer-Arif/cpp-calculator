@@ -14,7 +14,20 @@ int main() {
   int num2{};
   std::cin >> num2;
 
-
+  switch (op) {
+  case '+':
+    std::cout << num1 + num2;
+    break;
+  case '-':
+    std::cout << num1 - num2;
+    break;
+  case '*':
+    std::cout << num1 * num2;
+    break;
+  case '/':
+    std::cout << (num1 / num2);
+    break;
+  }
   
   return 0;
 }
